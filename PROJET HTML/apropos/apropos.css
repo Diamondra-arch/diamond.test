@@ -1,0 +1,135 @@
+body{
+  background-image: url("../les_images/fond_4.jpg");
+  background-repeat: no-repeat;
+  background-size:cover;
+  background-attachment:fixed;
+}
+header{
+    height: 50px;
+
+}
+
+
+nav{
+    
+    display: inline-block;
+    width: 700px;
+    text-align: right;
+    /* margin-top: 10px; */
+    margin-left: 500px;
+    margin-right: 0;
+    background-color: rgba(145, 136, 136, 0.3);
+}
+ nav ul
+ {
+list-style-type: none;
+
+
+ }
+ nav li
+ {
+    display: inline-block;
+    margin-right: 15px;
+    
+ }
+ nav a{
+font-size: 30px;
+ color:white;
+ padding-right: 5px;
+ text-decoration: none;
+ font-style:italic;
+  text-shadow: 2px 2px 4px black;
+ 
+ }
+nav  a:hover
+ {  
+    
+    font-size: 35px;
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 50%;
+ }
+#log{
+    border-radius: 50%;
+    width: 90px;
+    height: 90px;
+    float: left;
+    z-index: 1;
+}
+
+#wrapper
+{
+    text-align: center;    
+    color: rgb(240, 241, 239);
+    margin-top: 200px;
+    margin-left: 100px;
+    margin-bottom: 0;
+    font-size: 30px;
+     text-shadow: 4px 4px 8px rgb(10, 7, 7);
+    font-weight: bolder;
+    height: 200px;
+    width: 1000px;
+    background-color: rgba(19, 17, 17, 0.3);
+    border-radius: 10px;
+    position: relative;
+    text-align: center;
+    
+
+}
+div h3
+{
+    padding-top: 20px;
+}
+
+footer{
+ height: 50px;
+ width: 200px;
+ margin-top: 100px;
+ margin-bottom: 0;
+ 
+}
+footer p{
+background-color: aliceblue;
+font-size: medium;
+}
+section{
+    border-style:inset;
+    margin: 50px;
+    margin-left: 100px;
+    background-color:white;
+    /* width: 700px; */
+    border-radius: 10px;
+    font-size: 20px;
+    padding-left: 50px;
+}
+form
+{
+    border: 1px groove black;
+    width: 700px;
+    padding-left: 20px;
+    background-color:rgba(145, 136, 136, 0.3);
+    color: black ;
+    text-shadow: 4px 4px 8px rgb(255, 255, 255);
+    padding-bottom: 20px;
+    margin-bottom: 15px;
+   
+}
+form label,input,p
+{
+    margin-top: 10px;
+}
+ #envoyer
+ {
+    margin-left: 500px;
+ }
+ .precision
+ {
+    text-decoration: none;
+    color:rgb(127, 89, 231)
+
+ }
+ .precision:hover
+ {
+    color:blue;
+    
+ }
